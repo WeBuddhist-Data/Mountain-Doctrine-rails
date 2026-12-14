@@ -96,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "README.md",
+                "file": "1-SOURCES/Text/རི་ཆོས་ངེས་དོན་རྒྱ་མཚོ།.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -106,7 +106,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for README"
+              "title": "Backlinks"
             }
           },
           {
@@ -115,12 +115,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "README.md",
+                "file": "1-SOURCES/Text/རི་ཆོས་ངེས་དོན་རྒྱ་མཚོ།.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from README"
+              "title": "Outgoing links"
             }
           },
           {
@@ -158,13 +158,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "README.md",
+                "file": "1-SOURCES/Text/རི་ཆོས་ངེས་དོན་རྒྱ་མཚོ།.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of README"
+              "title": "Outline"
             }
           },
           {
@@ -176,13 +176,23 @@
               "icon": "git-pull-request",
               "title": "Source Control"
             }
+          },
+          {
+            "id": "7011429b3dc2ac3e",
+            "type": "leaf",
+            "state": {
+              "type": "gemini-agent-view",
+              "state": {},
+              "icon": "sparkles",
+              "title": "Agent Mode"
+            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 627.9444580078125
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -197,14 +207,14 @@
       "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
-  "active": "eb2538ea3fa47051",
+  "active": "1010fdbaeceef62a",
   "lastOpenFiles": [
+    "0-INBOX/TOCs/toc-རི་ཆོས་ངེས་དོན་རྒྱ་མཚོའི་ས་བཅད།.md",
+    "1-SOURCES/Text/རི་ཆོས་ངེས་དོན་རྒྱ་མཚོ།.md",
     "2-RAILS/Sections/Raw/ri-chos-sabcad.md",
     "1-SOURCES/Commentaries/རི་ཆོས་ངེས་དོན་རྒྱ་མཚོའི་ས་བཅད།.md",
     "4-SYSTEM/Skills/structural-outline-ingest/SKILL.md",
-    "0-INBOX/TOCs/toc-རི་ཆོས་ངེས་དོན་རྒྱ་མཚོའི་ས་བཅད།.md",
     "0-INBOX/TOCs/seda2g57T",
-    "1-SOURCES/Text/རི་ཆོས་ངེས་དོན་རྒྱ་མཚོ།.md",
     "0-INBOX/TOCs",
     "gemini-scribe/Scheduled-Tasks/Runs",
     "gemini-scribe/Skills",
