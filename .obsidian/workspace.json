@@ -192,7 +192,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 627.9444580078125
+    "width": 213.80316162109375,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -207,7 +208,7 @@
       "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
-  "active": "1010fdbaeceef62a",
+  "active": "de4070ad19ee4cd2",
   "lastOpenFiles": [
     "0-INBOX/TOCs/toc-རི་ཆོས་ངེས་དོན་རྒྱ་མཚོའི་ས་བཅད།.md",
     "1-SOURCES/Text/རི་ཆོས་ངེས་དོན་རྒྱ་མཚོ།.md",
