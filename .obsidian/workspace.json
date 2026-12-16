@@ -188,12 +188,11 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 213.80316162109375,
-    "collapsed": true
+    "width": 213.80316162109375
   },
   "left-ribbon": {
     "hiddenItems": {
